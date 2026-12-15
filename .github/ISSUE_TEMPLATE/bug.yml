@@ -1,0 +1,56 @@
+name: "Bug / Erro"
+description: "Relatar bug: preencha passos para reproduzir, comportamento esperado/atual, ambiente e anexos."
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: passos_reproducao
+    attributes:
+      label: "Passos para reproduzir"
+      description: "Descreva passo a passo para reproduzir o bug (um por linha)."
+      placeholder: "1. Acessar ...\n2. Clicar em ...\n3. Observar ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: comportamento_esperado
+    attributes:
+      label: "Comportamento esperado"
+      placeholder: "O que deveria acontecer?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: comportamento_atual
+    attributes:
+      label: "Comportamento atual / Erro observado"
+      placeholder: "O que aconteceu em vez do esperado? Mensagens de erro, stack trace."
+    validations:
+      required: true
+
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: "Ambiente"
+      description: "SO, navegador, versão da app, branch, dispositivo, etc."
+      placeholder: "Ex: Chrome 116, Windows 10, produção"
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs / Console / Stack trace (se houver)"
+      placeholder: "Cole logs ou mensagens de erro aqui"
+    validations:
+      required: false
+
+  - type: textarea
+    id: anexos
+    attributes:
+      label: "Anexos / Links"
+      description: "Links para screenshots, vídeo, replay, endpoint, etc."
+      placeholder: "URL para imagem, link do ambiente de teste..."
+    validations:
+      required: false

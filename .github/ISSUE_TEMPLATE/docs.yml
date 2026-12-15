@@ -1,0 +1,32 @@
+name: "Nova Documentação"
+description: "Formulário para registrar uma nova demanda de documentação pendente."
+title: "[Docs] "
+labels:
+  - documentation
+body:
+  - type: textarea
+    id: processo
+    attributes:
+      label: "O que vai ser documentado"
+      description: "Qual processo ou documentação precisa ser registrado"
+      placeholder: "Ex: Stack tecnológica, incluindo backend, frontend, banco, bibliotecas, padrões"
+    validations:
+      required: true
+
+  - type: textarea
+    id: necessidade
+    attributes:
+      label: "Qual a necessidade dessa documentação"
+      description: "Qual o motivo de precisarmos documentar isso"
+      placeholder: "Ex: Facilitar a manutenção futura"
+    validations:
+      required: true
+
+  - type: textarea
+    id: informacoes_uteis
+    attributes:
+      label: "Informações úteis"
+      description: "O que incluir na documentação, quais itens, assuntos, tópicos, etc"
+      placeholder: "Ex: Lista de frameworks, estrutura de repositório, quais tecnologias, quando usar o que..."
+    validations:
+      required: false

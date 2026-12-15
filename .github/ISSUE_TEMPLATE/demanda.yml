@@ -1,0 +1,32 @@
+name: "Nova demanda/história de usuário"
+description: "Formulário para registrar novas demandas (histórias de usuário). Preencha com contexto, critérios, prioridade e informações úteis para o time."
+title: "[Demanda] "
+labels:
+  - backlog
+body:
+  - type: textarea
+    id: historia_usuario
+    attributes:
+      label: "História do usuário"
+      description: "Formato: Como <perfil>, eu quero <ação>, para <benefício>."
+      placeholder: "Ex: Como usuário administrador, eu quero ... para ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: criterios_aceitacao
+    attributes:
+      label: "Critérios de aceitação (checklist)"
+      description: "Escreva UM critério por linha usando o formato de checklist Markdown. Ex.: '- [ ] Critério 1'"
+      placeholder: "- [ ] Critério 1\n- [ ] Critério 2\n- [ ] Critério 3"
+    validations:
+      required: true
+
+  - type: textarea
+    id: informacoes_uteis
+    attributes:
+      label: "Informações úteis"
+      description: "Links, anexos, prints de tela, referências técnicas ou de negócio."
+      placeholder: "Ex: Link para documentação, referência de design, dados de exemplo..."
+    validations:
+      required: false
